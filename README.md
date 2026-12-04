@@ -44,16 +44,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,notion,figma&theme=dark" />
 </div>
 
-<h2 align="center">📊 Projetos em destaque</h2>
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**J.A.R.V.I.S**](https://github.com/Grolla05/J.A.R.V.I.S-Just-A-Rather-Very-Intelligent-System) | Assistente virtual autônomo com arquitetura RAG (Ollama LLaMA 3.2) | `Python` `JavaScript` |
-| [**Solar Points**](https://github.com/Grolla05/Project_SolarPoints) | Iluminação pública autônoma via IoT com nós ESP32 e georreferenciamento de fluxo de pedestres | `C++` `Python` `HTML/JS` |
-| [**Vestibuline**](https://github.com/projeto-EdTech) | Uma plataforma digital completa para auxiliar e aperfeiçoar os estuudos e notas dos Vestibulandos | `Java` `NextJS` `Tailwind CSS` `javaScript` |
-
-#
-
 ---
 <h2>Stats & Wrapped 2026</h2>
 
