@@ -55,6 +55,9 @@
 #
 
 ---
+<h2>Stats & Wrapped 2026</h2>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=Grolla05&theme=0)](https://git-wrapped.com/profiles/Grolla05)
 
 <div align="center">
   <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api?username=Grolla05&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
